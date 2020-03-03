@@ -10,6 +10,8 @@ Share events on social media- Ponnila- add to events view page, let the user cli
 
 Tool bar with drop down menu- Tesneem- lets the user navigate through the app, will include create event, view calendar, logout/login.
 
+Event creation- add tags 
+
 Sign up with google- Amara- give users the option to sign in with google
 
 Event indicator- Jay- Jay will work with the design that will symbolize when events are on the calendar 
