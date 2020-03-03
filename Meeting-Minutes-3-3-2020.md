@@ -10,3 +10,4 @@ Ponnila- notifications, share on social media, indicate event ended
 Jay- Full display view, calendar view for month and day
 
 We've created a base to go off of, but everyone knows what they're doing in terms of part 3 of the assignment at least, and we're going to work on the project design as we go using the creately website. 
+
