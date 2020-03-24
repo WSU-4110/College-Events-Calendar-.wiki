@@ -5,4 +5,4 @@ Our submit event button wasn't working on the Event Creation page, so we worked 
 
 What we need to do: continue last minute prep for presentation 3 on Thursday and wrapping up works- get saved events working, get search working, make the interface uniform and user friendly (event view).
 
-Before the presentation on Thursday, Ponnila's gonna work on adding the social media feature and Adam is working on the Saved Events page.
+Before the presentation on Thursday, Ponnila's gonna work on adding the social media feature and Adam is working on the Saved Events page. Tesneem is working on the implementing the search function and unifying the design.
