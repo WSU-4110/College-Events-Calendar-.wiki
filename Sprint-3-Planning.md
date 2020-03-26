@@ -6,5 +6,5 @@ For sprint 3, we plan on finishing up tasks that carried over from Sprint 2, as 
 5. Look into google maps - Ponnila
 6. Toggle functions based on who's signed in -  organizer VS student - Amara
 7. My Events (created by organizers) - Adam
-8. Delete function (to delete events) - Adam
+8. Delete function (to delete events, make sure change is reflected in saved events path) - Adam
 9. Unfollow event - Adam
