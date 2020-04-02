@@ -1,0 +1,2 @@
+Went over Sprint 3 planning, what features we want to implement and who wants to do what task.
+We went over a lot of Sprint 2 work, we discussed the structure of the database and how the new design will help with the implementation of some Sprint 3 features. Made sure everyone was working on their peer review. With that, we move on to implementing Sprint 3 features. 
